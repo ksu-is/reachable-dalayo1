@@ -18,3 +18,16 @@ with st.form("lost_item_form"):
 
     if submitted:
         st.success("Lost item report submitted!")
+
+        st.header("Report a Found Item")
+
+with st.form("found_item_form"):
+    found_name = st.text_input("Found item name")
+    found_description = st.text_area("Describe the found item")
+    found_location = st.text_input("Where was it found?")
+    date_found = st.date_input("Date found")
+
+    found_submitted = st.form_submit_button("Submit Found Item")
+
+    if found_submitted:
+        st.success("Found item report submitted!")
