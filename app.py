@@ -3,7 +3,6 @@ import streamlit as st
 st.title("Reachable")
 
 st.write("Welcome to Reachable, your campus lost and found application!")
-
 st.write("Find lost belongings or report items you have found.")
 
 st.header("Report a Lost Item")
@@ -17,9 +16,12 @@ with st.form("lost_item_form"):
     submitted = st.form_submit_button("Submit Report")
 
     if submitted:
-        st.success("Lost item report submitted!")
+        if not item_name.strip() or not description.strip() or not location.strip():
+            st.error("Please complete all required fields.")
+        else:
+            st.success("Lost item report submitted!")
 
-        st.header("Report a Found Item")
+st.header("Report a Found Item")
 
 with st.form("found_item_form"):
     found_name = st.text_input("Found item name")
@@ -30,4 +32,7 @@ with st.form("found_item_form"):
     found_submitted = st.form_submit_button("Submit Found Item")
 
     if found_submitted:
-        st.success("Found item report submitted!")
+        if not found_name.strip() or not found_description.strip() or not found_location.strip():
+            st.error("Please complete all required fields.")
+        else:
+            st.success("Found item report submitted!")
