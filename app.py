@@ -1,4 +1,7 @@
 import streamlit as st
+from database import initialize_database, save_report
+
+initialize_database()
 
 st.title("Reachable")
 
@@ -19,6 +22,7 @@ with st.form("lost_item_form"):
         if not item_name.strip() or not description.strip() or not location.strip():
             st.error("Please complete all required fields.")
         else:
+            save_report("Lost", item_name, description, location, date_lost)
             st.success("Lost item report submitted!")
 
 st.header("Report a Found Item")
@@ -35,4 +39,5 @@ with st.form("found_item_form"):
         if not found_name.strip() or not found_description.strip() or not found_location.strip():
             st.error("Please complete all required fields.")
         else:
+            save_report("Found", found_name, found_description, found_location, date_found)
             st.success("Found item report submitted!")

@@ -17,5 +17,16 @@ def initialize_database():
     conn.commit()
     conn.close()
 
+def save_report(report_type, item_name, description, location, report_date):
+    conn = sqlite3.connect("reachable.db")
+
+    conn.execute("""
+        INSERT INTO reports
+        (report_type, item_name, description, location, report_date)
+        VALUES (?, ?, ?, ?, ?)
+    """, (report_type, item_name, description, location, str(report_date)))
+
+    conn.commit()
+    conn.close()
 if __name__ == "__main__":
     initialize_database()
