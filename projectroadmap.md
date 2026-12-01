@@ -20,6 +20,12 @@
 - [x] Build found-item reporting form — dalayo1
 - [x] Test both reporting forms — dalayo1
 - [x] Commit and push code updates to GitHub — dalayo1
+- [x] Add input validation to both reporting forms — dalayo1
+- [x] Create SQLite database and reports table — dalayo1
+- [x] Add .gitignore to protect local database files — dalayo1
+- [x] Connect reporting forms to SQLite database — dalayo1
+- [x] Test and verify that reports are saved successfully — dalayo1
+
 ## Future Tasks
 - [ ] Create a SQLite database
 - [ ] Build lost-item and found-item forms
