@@ -10,8 +10,16 @@
 - [x] Update README.md — dalayo1
 - [x] Find and clone a related Python repository — dalayo1
 - [x] Test example code and document any issues — dalayo1
-- [ ] Design a lost-item report form — dalayo1
+- [x] Design a lost-item report form — dalayo1
 
+## Sprint 2 - Application Development
+
+- [x] Create initial Python Streamlit application — dalayo1
+- [x] Create Reachable welcome page — dalayo1
+- [x] Build lost-item reporting form — dalayo1
+- [x] Build found-item reporting form — dalayo1
+- [x] Test both reporting forms — dalayo1
+- [x] Commit and push code updates to GitHub — dalayo1
 ## Future Tasks
 - [ ] Create a SQLite database
 - [ ] Build lost-item and found-item forms
